@@ -6,3 +6,5 @@ wit/deps
 
 # Trash
 .DS_Store
+
+.env
