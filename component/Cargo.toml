@@ -1,0 +1,25 @@
+[package]
+name = "component"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[lints]
+workspace = true
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = [
+    "json",
+    "query",
+] }
+wstd = "0.6"
+wstd-axum = "0.6.7"
+
+[package.metadata.component]
+package = "tracking:app"
+
+[package.metadata.component.target]
+world = "component-world"
+path = "../wit"
